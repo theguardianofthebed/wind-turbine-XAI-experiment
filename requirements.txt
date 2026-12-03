@@ -1,0 +1,7 @@
+# The notebook checks for PyTorch and the scientific stack before importing the helpers.
+lime==0.2.0.1
+openpyxl>=3.1,<4
+python-calamine>=0.3,<1
+ipywidgets>=8,<9
+tqdm>=4,<5
+uv>=0.7,<1
